@@ -9,8 +9,8 @@
   },
   "devDependencies": {
     "@types/node": "^24.19.2",
-    "cypress": "^16.4.0",
-    "typescript": "^7.0.2"
+    "cypress": "^16.6.0",
+    "typescript": "^7.1.2"
   },
   "scripts": {
     "cy:open": "cypress open",
